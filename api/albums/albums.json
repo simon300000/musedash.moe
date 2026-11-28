@@ -30,6 +30,16 @@
       "free": false
   },
   {
+      "uid": "music_package_104",
+      "title": "SO FUNKIN' MUSE",
+      "tag": "Other",
+      "needPurchase": true,
+      "price": "¥25.00",
+      "jsonName": "ALBUM105",
+      "prefabsName": "AlbumDisco105",
+      "free": false
+  },
+  {
       "uid": "music_package_103",
       "title": "肥宅快乐包 Vol.21",
       "tag": "Happy",
