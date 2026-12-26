@@ -30,6 +30,16 @@
       "free": false
   },
   {
+      "uid": "music_package_105",
+      "title": "圣诞夜的摘星者",
+      "tag": "Theme",
+      "needPurchase": true,
+      "price": "¥25.00",
+      "jsonName": "ALBUM106",
+      "prefabsName": "AlbumDisco106",
+      "free": false
+  },
+  {
       "uid": "music_package_104",
       "title": "SO FUNKIN' MUSE",
       "tag": "Other",

@@ -53,12 +53,15 @@
         "levelDesigner1": "HXJ_ConveX",
         "levelDesigner2": "HXJ_ConveX",
         "levelDesigner3": "SugarSu feat.RavE",
+        "levelDesigner4": "ForeverFXS",
         "difficulty1": "3",
         "difficulty2": "6",
         "difficulty3": "9",
+        "difficulty4": "11",
         "callBackDifficulty1": "3",
         "callBackDifficulty2": "6",
         "callBackDifficulty3": "9",
+        "callBackDifficulty4": "11",
         "unlockLevel": "0"
     },
     {
